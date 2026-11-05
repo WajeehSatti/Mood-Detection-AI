@@ -1,0 +1,272 @@
+[
+  {
+    "text": "The service made me really happy today",
+    "expected": 2,
+    "predicted": 2
+  },
+  {
+    "text": "What a fantastic surprise",
+    "expected": 2,
+    "predicted": 2
+  },
+  {
+    "text": "I am delighted with the outcome",
+    "expected": 2,
+    "predicted": 2
+  },
+  {
+    "text": "This was the best purchase I have made",
+    "expected": 2,
+    "predicted": 0
+  },
+  {
+    "text": "The teacher gave such helpful feedback",
+    "expected": 2,
+    "predicted": 2
+  },
+  {
+    "text": "A wonderful and lovely afternoon",
+    "expected": 2,
+    "predicted": 2
+  },
+  {
+    "text": "This experience was brilliant",
+    "expected": 2,
+    "predicted": 2
+  },
+  {
+    "text": "Everything is going really well",
+    "expected": 2,
+    "predicted": 2
+  },
+  {
+    "text": "I loved every minute of the movie",
+    "expected": 2,
+    "predicted": 2
+  },
+  {
+    "text": "The meal tasted delicious",
+    "expected": 2,
+    "predicted": 2
+  },
+  {
+    "text": "I feel inspired by my progress",
+    "expected": 2,
+    "predicted": 0
+  },
+  {
+    "text": "The update is a huge improvement",
+    "expected": 2,
+    "predicted": 2
+  },
+  {
+    "text": "I am so excited about this project",
+    "expected": 2,
+    "predicted": 2
+  },
+  {
+    "text": "This app is nice and easy to use",
+    "expected": 2,
+    "predicted": 2
+  },
+  {
+    "text": "I am grateful to be here",
+    "expected": 2,
+    "predicted": 2
+  },
+  {
+    "text": "I had a really good time",
+    "expected": 2,
+    "predicted": 2
+  },
+  {
+    "text": "That was a thoughtful gesture",
+    "expected": 2,
+    "predicted": 2
+  },
+  {
+    "text": "The room was clean and comfortable",
+    "expected": 2,
+    "predicted": 2
+  },
+  {
+    "text": "This is a total waste of money",
+    "expected": 0,
+    "predicted": 0
+  },
+  {
+    "text": "The movie was painful to watch",
+    "expected": 0,
+    "predicted": 0
+  },
+  {
+    "text": "I am really upset about the delay",
+    "expected": 0,
+    "predicted": 0
+  },
+  {
+    "text": "The app crashes all the time",
+    "expected": 0,
+    "predicted": 1
+  },
+  {
+    "text": "This was a terrible choice",
+    "expected": 0,
+    "predicted": 0
+  },
+  {
+    "text": "The restaurant was awful",
+    "expected": 0,
+    "predicted": 0
+  },
+  {
+    "text": "I regret buying this product",
+    "expected": 0,
+    "predicted": 0
+  },
+  {
+    "text": "The lecture was so boring",
+    "expected": 0,
+    "predicted": 0
+  },
+  {
+    "text": "The service is rude and unhelpful",
+    "expected": 0,
+    "predicted": 0
+  },
+  {
+    "text": "I feel frustrated with this situation",
+    "expected": 0,
+    "predicted": 0
+  },
+  {
+    "text": "What a disappointing experience",
+    "expected": 0,
+    "predicted": 0
+  },
+  {
+    "text": "I am unhappy with what happened",
+    "expected": 0,
+    "predicted": 0
+  },
+  {
+    "text": "This is not good at all",
+    "expected": 0,
+    "predicted": 0
+  },
+  {
+    "text": "This feature is difficult and confusing",
+    "expected": 0,
+    "predicted": 0
+  },
+  {
+    "text": "Nothing seems to be working correctly",
+    "expected": 0,
+    "predicted": 0
+  },
+  {
+    "text": "I had a horrible day",
+    "expected": 0,
+    "predicted": 0
+  },
+  {
+    "text": "The app is unreliable and slow",
+    "expected": 0,
+    "predicted": 0
+  },
+  {
+    "text": "The support team was very rude",
+    "expected": 0,
+    "predicted": 0
+  },
+  {
+    "text": "The meeting is at two o clock",
+    "expected": 1,
+    "predicted": 1
+  },
+  {
+    "text": "The notebook is next to the keyboard",
+    "expected": 1,
+    "predicted": 1
+  },
+  {
+    "text": "I will travel to campus tomorrow",
+    "expected": 1,
+    "predicted": 1
+  },
+  {
+    "text": "The file was saved yesterday",
+    "expected": 1,
+    "predicted": 1
+  },
+  {
+    "text": "There are twenty students in class",
+    "expected": 1,
+    "predicted": 1
+  },
+  {
+    "text": "The screen shows the home page",
+    "expected": 1,
+    "predicted": 1
+  },
+  {
+    "text": "Please open the third chapter",
+    "expected": 1,
+    "predicted": 1
+  },
+  {
+    "text": "I need a new folder for my notes",
+    "expected": 1,
+    "predicted": 2
+  },
+  {
+    "text": "The device is connected to Wi Fi",
+    "expected": 1,
+    "predicted": 1
+  },
+  {
+    "text": "This message contains two sentences",
+    "expected": 1,
+    "predicted": 1
+  },
+  {
+    "text": "I sent an email this morning",
+    "expected": 1,
+    "predicted": 0
+  },
+  {
+    "text": "The train leaves at eight",
+    "expected": 1,
+    "predicted": 1
+  },
+  {
+    "text": "We have a meeting tomorrow",
+    "expected": 1,
+    "predicted": 1
+  },
+  {
+    "text": "The application uses an offline model",
+    "expected": 1,
+    "predicted": 1
+  },
+  {
+    "text": "The building has three entrances",
+    "expected": 1,
+    "predicted": 1
+  },
+  {
+    "text": "My computer is on the table",
+    "expected": 1,
+    "predicted": 1
+  },
+  {
+    "text": "I wrote down the phone number",
+    "expected": 1,
+    "predicted": 0
+  },
+  {
+    "text": "The order number is on the receipt",
+    "expected": 1,
+    "predicted": 1
+  }
+]

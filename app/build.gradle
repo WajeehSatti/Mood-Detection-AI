@@ -1,0 +1,45 @@
+plugins {
+    id 'com.android.application'
+}
+
+android {
+    namespace 'com.ubaid.smartmood'
+    compileSdk 35
+
+    defaultConfig {
+        applicationId 'com.ubaid.smartmood'
+        minSdk 26
+        targetSdk 34
+        versionCode 1
+        versionName '1.0'
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+
+    // AGP 8.7.3 packages native .so libraries on 16 KB ZIP boundaries.
+    // This alone cannot fix 4 KB ELF files, so the LiteRT dependency above is vital.
+    packaging {
+        jniLibs {
+            useLegacyPackaging = false
+        }
+    }
+
+    buildTypes {
+        release {
+            minifyEnabled false
+        }
+    }
+}
+
+dependencies {
+    // LiteRT is the maintained successor to TensorFlow Lite.
+    // Version 1.4.2 preserves the Java Interpreter API and ships native libraries
+    // built for devices using 16 KB memory pages (unlike old TFLite 2.17.0).
+    // Only the core runtime and API are needed; avoid extra support/native libraries.
+    implementation 'com.google.ai.edge.litert:litert:1.4.2'
+    implementation 'com.google.ai.edge.litert:litert-api:1.4.2' 
+    testImplementation 'junit:junit:4.13.2'
+}

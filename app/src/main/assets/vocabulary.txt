@@ -1,0 +1,1024 @@
+a
+a a
+a battery
+a big
+a brilliant
+a complete
+a great
+a happy
+a horrible
+a joy
+a major
+a negative
+a new
+a nice
+a number
+a pleasant
+a positive
+a serious
+a stressful
+a walk
+a waste
+a wonderful
+about
+about the
+about this
+about tomorrow
+according
+according to
+affordable
+afternoon
+afternoon is
+afternoon was
+again
+am
+am delighted
+am feeling
+am grateful
+am really
+am sitting
+am thankful
+am tired
+am writing
+amazing
+angry
+annoying
+app
+app is
+app seemed
+app was
+application
+application is
+application turned
+application was
+are
+article
+article is
+article was
+assignment
+assignment is
+assignment was
+at
+at noon
+at six
+at three
+available
+awesome
+awful
+bad
+battery
+be
+be discussed
+beautiful
+beautifully
+beautifully designed
+been
+been recorded
+better
+better than
+big
+big disappointment
+bland
+blue
+book
+book feels
+book has
+book is
+book was
+books
+boring
+bottle
+bottle is
+brilliant
+brilliant idea
+broken
+browser
+browser tab
+buggy
+building
+building has
+buttons
+buttons on
+by
+by the
+camera
+camera is
+camera was
+caring
+checked
+checked the
+cheerful
+choice
+class
+class has
+class is
+class was
+classroom
+clear
+closes
+closes at
+comfortable
+complete
+complete failure
+complicated
+conference
+conference is
+confusing
+contains
+costs
+costs five
+course
+course is
+course starts
+course was
+cover
+covers
+covers machine
+date
+date is
+day
+day is
+day seemed
+day turned
+day was
+delayed
+delicious
+delighted
+delighted by
+delightful
+delivery
+delivery date
+delivery feels
+delivery felt
+delivery is
+delivery was
+depressed
+design
+design feels
+design is
+design was
+designed
+desk
+device
+device has
+difficult
+disappointed
+disappointing
+disappointment
+disastrous
+discussed
+discussed tomorrow
+disgusting
+disorganized
+do
+document
+down
+dreadful
+easy
+effective
+efficient
+empty
+encouraging
+enjoyable
+entrance
+errors
+evening
+evening feels
+evening is
+evening seems
+evening was
+event
+event is
+event was
+everything
+everything went
+exactly
+exactly what
+excellent
+exceptional
+excited
+exciting
+exhausted
+exhausting
+expected
+expensive
+experience
+experience is
+experience to
+experience was
+explanation
+explanation is
+explanation turned
+explanation was
+fabulous
+failure
+fantastic
+fast
+favorite
+favorite part
+feature
+feature felt
+feature is
+feature seemed
+feature seems
+feature was
+feel
+feels
+feels a
+feels not
+feels very
+felt
+felt a
+file
+finished
+finished at
+first
+five
+floors
+folder
+for
+for next
+for the
+for your
+four
+four floors
+friday
+friendly
+frustrated
+frustrating
+full
+full of
+fun
+game
+game is
+game was
+general
+general i
+general this
+genuinely
+genuinely a
+good
+good yesterday
+grateful
+great
+great experience
+had
+had a
+happy
+happy moment
+hard
+hard to
+has
+has a
+has been
+has four
+has two
+headphones
+headphones is
+headphones was
+heartwarming
+help
+helpful
+high
+high quality
+honestly
+honestly i
+honestly it
+honestly the
+honestly this
+hopeful
+horrible
+horrible experience
+horrible morning
+hotel
+hotel felt
+hotel is
+hotel turned
+hotel was
+i
+i am
+i checked
+i expected
+i feel
+i had
+i have
+i opened
+i really
+i received
+i think
+i uploaded
+i want
+i wanted
+i was
+i went
+i will
+idea
+idea is
+idea seems
+idea was
+impressive
+improvement
+in
+in general
+in java
+in my
+in november
+in the
+incredible
+ineffective
+inefficient
+information
+information i
+information the
+inspiring
+interface
+interface felt
+interface is
+interface seems
+interface was
+is
+is a
+is amazing
+is an
+is available
+is awesome
+is beautiful
+is blue
+is brilliant
+is buggy
+is caring
+is clear
+is comfortable
+is delayed
+is delicious
+is disappointed
+is disappointing
+is disastrous
+is down
+is empty
+is exactly
+is excellent
+is excited
+is friday
+is frustrated
+is genuinely
+is great
+is helpful
+is horrible
+is impressive
+is in
+is joyful
+is late
+is listed
+is marvelous
+is my
+is near
+is not
+is on
+is outstanding
+is overpriced
+is painful
+is pleasant
+is poor
+is quick
+is really
+is reliable
+is remarkable
+is satisfying
+is scheduled
+is shown
+is slow
+is stressed
+is successful
+is such
+is tasty
+is ten
+is the
+is two
+is uncomfortable
+is unfriendly
+is unhappy
+is unhelpful
+is unreliable
+is upsetting
+is very
+is well
+is wonderful
+is worried
+is worse
+is written
+issue
+it
+it feels
+it was
+java
+journey
+journey felt
+journey is
+journey was
+joy
+joy to
+joyful
+keyboard
+keyboard has
+kind
+kindness
+lamp
+lamp is
+late
+learning
+least
+least favorite
+lecture
+lecture feels
+lecture felt
+lecture finished
+lecture is
+lecture was
+like
+like this
+listed
+listed in
+lonely
+lousy
+loved
+lovely
+made
+major
+major issue
+marvelous
+me
+meal
+meal is
+meal turned
+meal was
+mediocre
+meeting
+meeting is
+meeting was
+messy
+miserable
+moment
+morning
+morning i
+morning is
+morning the
+morning was
+movie
+movie is
+movie seemed
+movie turned
+movie was
+much
+much better
+music
+music is
+music seems
+music was
+my
+my day
+my evening
+my least
+my lecture
+my opinion
+my phone
+my presentation
+my project
+my service
+my staff
+my teacher
+near
+near the
+negative
+negative experience
+nervous
+nervous about
+never
+never worked
+new
+next
+next week
+nice
+nice improvement
+noon
+not
+not a
+not amazing
+not awful
+not bad
+not difficult
+not disappointing
+not enjoyable
+not frustrating
+not good
+not great
+not happy
+not helpful
+not impressive
+not pleasant
+not satisfied
+not terrible
+not that
+not too
+not unpleasant
+not useful
+not what
+not working
+not worth
+notebook
+november
+of
+of errors
+of time
+on
+on the
+on this
+opened
+opinion
+opinion this
+optimistic
+order
+order is
+order was
+organized
+out
+out a
+out poor
+outstanding
+overall
+overall the
+overpriced
+page
+painful
+part
+parts
+pathetic
+perfect
+perfectly
+performance
+performance felt
+performance is
+performance was
+phone
+phone is
+phone turned
+phone was
+plan
+plan is
+plan was
+pleasant
+pleasant surprise
+pleased
+poor
+poor quality
+positive
+positive experience
+presentation
+presentation feels
+presentation is
+presentation turned
+presentation was
+pretty
+pretty good
+price
+problem
+problems
+product
+product is
+product was
+project
+project feels
+project is
+project was
+proud
+purchase
+purchase is
+purchase was
+quality
+quality is
+quality seems
+quality was
+quick
+rain
+really
+really annoyed
+really bad
+really good
+really like
+received
+received the
+recommend
+recommend this
+recorded
+refreshing
+reliable
+relieved
+remarkable
+report
+report has
+report i
+report says
+report the
+restaurant
+restaurant felt
+restaurant is
+restaurant seemed
+restaurant was
+result
+result is
+result seems
+result was
+results
+room
+room is
+room was
+rude
+ruined
+ruined my
+sad
+satisfied
+satisfying
+say
+say that
+says
+says rain
+schedule
+scheduled
+scheduled for
+screen
+screen is
+screen turned
+screen was
+seemed
+seemed a
+seemed not
+seemed well
+seems
+seems a
+seems well
+sells
+sells books
+sentence
+serious
+serious problem
+service
+service feels
+service is
+service seemed
+service was
+shop
+shop closes
+shown
+shown on
+sitting
+sitting in
+six
+slow
+smooth
+so
+so nice
+software
+software is
+software seems
+software turned
+software was
+splendid
+staff
+staff feels
+staff is
+staff was
+start
+start at
+starts
+starts next
+station
+stressed
+stressful
+stressful experience
+students
+successful
+such
+superb
+support
+support is
+support was
+supportive
+surprise
+system
+system is
+system was
+tasteless
+tasty
+teacher
+teacher feels
+teacher is
+teacher was
+team
+team is
+team seems
+team was
+terrible
+terribly
+terribly designed
+terrific
+than
+than expected
+thankful
+that
+that app
+that day
+that expensive
+that feature
+that i
+that movie
+that this
+the
+the afternoon
+the app
+the application
+the article
+the assignment
+the book
+the building
+the camera
+the class
+the conference
+the course
+the day
+the delivery
+the design
+the desk
+the device
+the document
+the entrance
+the evening
+the event
+the experience
+the explanation
+the feature
+the file
+the first
+the folder
+the game
+the headphones
+the hotel
+the idea
+the interface
+the journey
+the lamp
+the lecture
+the meal
+the meeting
+the morning
+the movie
+the music
+the order
+the performance
+the phone
+the plan
+the presentation
+the price
+the product
+the project
+the purchase
+the quality
+the report
+the restaurant
+the result
+the results
+the room
+the schedule
+the screen
+the service
+the shop
+the software
+the staff
+the station
+the store
+the support
+the system
+the table
+the teacher
+the team
+the time
+the train
+the trip
+the tutorial
+the update
+the water
+the weather
+the website
+the week
+the window
+the workshop
+the worst
+there
+there are
+think
+think the
+think this
+thirty
+this
+this afternoon
+this app
+this application
+this article
+this assignment
+this book
+this camera
+this class
+this course
+this day
+this delivery
+this design
+this evening
+this event
+this experience
+this explanation
+this feature
+this game
+this headphones
+this hotel
+this idea
+this interface
+this is
+this journey
+this lecture
+this meal
+this meeting
+this morning
+this movie
+this music
+this order
+this page
+this performance
+this phone
+this plan
+this presentation
+this product
+this project
+this purchase
+this quality
+this restaurant
+this result
+this room
+this screen
+this service
+this software
+this staff
+this support
+this system
+this teacher
+this team
+this trip
+this tutorial
+this update
+this website
+this week
+this workshop
+thoughtful
+three
+time
+tired
+to
+to me
+to say
+to the
+to understand
+to use
+to watch
+today
+today has
+today i
+today the
+today this
+tomorrow
+too
+too slow
+train
+train arrived
+train ticket
+trip
+trip is
+trip seemed
+trip was
+turned
+turned out
+tutorial
+tutorial is
+tutorial seems
+tutorial was
+two
+two assignments
+two parts
+two thirty
+unacceptable
+uncomfortable
+understand
+unfair
+unfriendly
+unhappy
+unhelpful
+unpleasant
+unreliable
+update
+update is
+update was
+updated
+updated yesterday
+uploaded
+uploaded the
+upset
+upsetting
+use
+useful
+useless
+uses
+uses java
+very
+very bad
+very disappointing
+very good
+video
+video is
+walk
+want
+want to
+wanted
+was
+was a
+was amazing
+was buggy
+was comfortable
+was delightful
+was fantastic
+was inefficient
+was not
+was really
+was superb
+was supportive
+was terrible
+was updated
+was very
+was well
+waste
+waste of
+wasteful
+watch
+water
+water bottle
+we
+weak
+weather
+weather report
+website
+website is
+website was
+week
+week is
+week turned
+week was
+well
+well made
+well organized
+well written
+went
+went for
+what
+what a
+what i
+will
+will be
+will meet
+will never
+will start
+window
+with
+with the
+wonderful
+wonderful morning
+worked
+working
+working perfectly
+working well
+workshop
+workshop is
+workshop was
+worried
+worrying
+worse
+worse than
+worst
+worst choice
+worth
+worth it
+worth the
+worthwhile
+written
+written in
+yesterday
+yesterday i
+yesterday the
+you
+your
+your information

@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">SmartMood</string>
+    <string name="hint_sentence">How was your day? Write a few words here…</string>
+    <string name="action_analyze">✦  Analyze sentiment</string>
+    <string name="action_clear">Clear text</string>
+    <string name="intro_title">Discover the tone\nof your words.</string>
+    <string name="intro_subtitle">Simple sentiment analysis, powered by a real on-device AI model.</string>
+    <string name="result_title">Analysis result</string>
+    <string name="emoji_positive">😊</string>
+
+    <string name="symbol_mark">✦</string>
+    <string name="symbol_description">SmartMood symbol</string>
+    <string name="header_subtitle">OFFLINE SENTIMENT AI</string>
+    <string name="version_text">v1.0</string>
+    <string name="model_status_loading">Loading AI model…</string>
+    <string name="model_status_ready">●  AI model ready  ·  Offline &amp; private</string>
+    <string name="model_status_unavailable">Model unavailable — check the packaged .tflite file</string>
+    <string name="your_message">Your message</string>
+    <string name="counter_format">%1$d / %2$d</string>
+    <string name="initial_counter">0 / 280</string>
+    <string name="try_example">TRY AN EXAMPLE</string>
+    <string name="example_positive">😊  Positive</string>
+    <string name="example_neutral">😐  Neutral</string>
+    <string name="example_negative">😕  Negative</string>
+    <string name="positive_tone">Positive tone</string>
+    <string name="neutral_tone">Neutral tone</string>
+    <string name="negative_tone">Negative tone</string>
+    <string name="tone_format">%1$s tone</string>
+    <string name="model_scores_title">MODEL SCORES</string>
+    <string name="label_positive">Positive</string>
+    <string name="label_neutral">Neutral</string>
+    <string name="label_negative">Negative</string>
+    <string name="percent_format">%1$d%%</string>
+    <string name="initial_percent">0%</string>
+    <string name="privacy_footer">🔒  Text stays on this device  •  Educational AI demo</string>
+    <string name="disclaimer_footer">For short English text · Not a mental-health assessment</string>
+
+    <string name="error_empty_input">Please write a sentence first</string>
+    <string name="error_model_unavailable">The AI model is not available</string>
+    <string name="error_could_not_load_model">Could not load AI model: %1$s</string>
+    <string name="error_prediction">Prediction error: %1$s</string>
+    <string name="result_detail_format">The model\'s top score is %1$d%% for %2$s sentiment.</string>
+    <string name="model_note_format">%1$d vocabulary features recognized. %2$sScores are model estimates, not proof of someone\'s emotions.</string>
+    <string name="uncertain_note">This prediction is uncertain; try a clearer sentence. </string>
+</resources>

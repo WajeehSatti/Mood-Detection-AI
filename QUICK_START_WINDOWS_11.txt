@@ -1,0 +1,20 @@
+SmartMood — BEGINNER QUICK START ON WINDOWS 11
+================================================
+1. Right-click SmartMood_Java_TFLite_AndroidStudio_Project.zip -> Extract All.
+2. Open Android Studio -> File -> Open.
+3. Choose the whole SmartMood_Android_Project folder (NOT app, java or XML).
+4. Trust the project and let Android Studio download any missing Gradle/SDK items.
+5. Press Ctrl+Shift+A, type "Sync Project with Gradle Files", and run it.
+6. If Gradle sync fails, set Gradle JDK to 17 and install Android SDK API 35.
+7. Tools -> Device Manager -> Create Virtual Device -> choose a phone emulator.
+8. Choose the app configuration -> green Run triangle.
+9. Tap Positive, Neutral or Negative -> Analyze sentiment.
+10. Save screenshots after app successfully runs. Upload to GitHub after testing.
+
+IMPORTANT: Source code, XML and model exist; Android build/emulator execution are
+not verified in this environment. Read README.md and BUILD_STATUS.md for details.
+
+16 KB FIX: This revision uses LiteRT 1.4.2 rather than old TFLite 2.17.0.
+After Gradle sync, select Build > Clean Project > Rebuild Project.
+Then check the generated APK using Build > Analyze APK; look at native-lib alignment.
+See README.md section 2A for detailed steps and 16 KB emulator verification.

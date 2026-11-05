@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="ink">#252344</color>
+    <color name="muted">#74718A</color>
+    <color name="page">#F8F7FD</color>
+    <color name="white">#FFFFFF</color>
+    <color name="primary">#6954C5</color>
+    <color name="primary_deep">#30216F</color>
+    <color name="light_purple">#F0EBFF</color>
+    <color name="divider">#EAE6F2</color>
+    <color name="track">#EFEAF5</color>
+    <color name="positive">#18A477</color>
+    <color name="neutral">#E4A644</color>
+    <color name="negative">#E6657D</color>
+</resources>
